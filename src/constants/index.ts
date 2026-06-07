@@ -1,0 +1,34 @@
+export const ORDER = {
+  PAYMENT_METHODS: ['COD'] as const,
+  DEFAULT_PAYMENT: 'COD',
+  FREE_SHIPPING_THRESHOLD: 100,
+  SHIPPING_COST: 10,
+  TAX_RATE: 0.09,
+} as const;
+
+export const PAGINATION = {
+  DEFAULT_PAGE: 1,
+  DEFAULT_LIMIT: 10,
+  MAX_LIMIT: 100,
+  ADMIN_DEFAULT_LIMIT: 20,
+} as const;
+
+export const SALT_ROUNDS = 12;
+
+export const TOKEN = {
+  EXPIRES_IN: '30d',
+} as const;
+
+export const HTTP_STATUS = {
+  OK: 200,
+  CREATED: 201,
+  NO_CONTENT: 204,
+  BAD_REQUEST: 400,
+  UNAUTHORIZED: 401,
+  FORBIDDEN: 403,
+  NOT_FOUND: 404,
+  CONFLICT: 409,
+  UNPROCESSABLE: 422,
+  TOO_MANY: 429,
+  INTERNAL: 500,
+} as const;
